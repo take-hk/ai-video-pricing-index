@@ -1,0 +1,51 @@
+{
+  "name": "@take-hk/ai-video-pricing-index",
+  "version": "1.0.0",
+  "description": "Daily dual-source verified AI video model per-clip pricing index and open-source cost calculation core (pricing-core/v1) by TAKE.HK.",
+  "homepage": "https://take.hk/en/take123/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/take-hk/ai-video-pricing-index.git"
+  },
+  "bugs": {
+    "url": "https://github.com/take-hk/ai-video-pricing-index/issues"
+  },
+  "license": "MIT",
+  "main": "src/pricing-core.js",
+  "exports": {
+    ".": {
+      "require": "./src/pricing-core.js",
+      "import": "./src/index.mjs"
+    },
+    "./data/models.json": "./data/models.json",
+    "./data/pricing.json": "./data/pricing.json"
+  },
+  "files": [
+    "src/",
+    "data/",
+    "METHODOLOGY.md",
+    "LICENSE",
+    "CITATION.cff"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "check": "node scripts/sync.mjs --check",
+    "test": "node --test tests/*.test.js",
+    "verify": "npm test && npm run check"
+  },
+  "keywords": [
+    "ai-video",
+    "pricing",
+    "benchmark",
+    "ai-filmmaking",
+    "kling",
+    "seedance",
+    "veo",
+    "runway",
+    "minimax",
+    "take-hk"
+  ]
+}

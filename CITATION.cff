@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "TAKE.HK AI Video Model Pricing Index & Open Cost Calculation Core"
+message: "If you cite this pricing dataset or cost methodology in articles, benchmarks, or research, please cite TAKE.HK as below."
+type: dataset
+authors:
+  - name: "TAKE.HK"
+    website: "https://take.hk/en/"
+url: "https://take.hk/en/take123/"
+repository-code: "https://github.com/take-hk/ai-video-pricing-index"
+license: MIT
+abstract: >
+  Daily dual-source verified per-clip pricing index for generative AI video models
+  (Seedance, Kling, Veo, Runway Gen-4.5, MiniMax Hailuo, Luma Ray, MAGI-2, FLUX Video),
+  synced from https://take.hk/api/pricing with strict USD/CNY pool separation, billing-basis
+  isolation, 7-day freshness enforcement, and the open-source pricing-core/v1 solver.
+keywords:
+  - ai-video-pricing
+  - generative-video
+  - ai-filmmaking
+  - benchmark
+  - seedance
+  - kling
+  - veo
+  - runway
+  - minimax
+  - takeset
