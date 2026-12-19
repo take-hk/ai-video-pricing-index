@@ -70,6 +70,7 @@ const PLATFORM_NAMES = {
   'vidomuse': 'VidoMuse',
   'viggle-ai': 'Viggle AI',
   'volcengine': 'Volcengine Ark',
+  'wan-3-0': 'Aliyun Bailian (Official API)',
   'wavespeed': 'WaveSpeedAI',
   'xiaoyunque': 'Xiaoyunque',
 };
@@ -216,7 +217,26 @@ export function validatePayloads(modelsPayload, pricingPayload, { minRows = 1 } 
   return { crossVerifiedPrices: checked };
 }
 
+// Model pages that exist on take.hk but are not in the 9-model /api/models
+// summary; link rows straight to their own page instead of the brand page.
+const VARIANT_MODEL_SLUGS = {
+  'kling-model|4.5 Preview': 'kling-model-4-5-preview',
+  'minimax|H3 Max': 'minimax-h3-max',
+  'minimax|H3 Max Turbo': 'minimax-h3-max-turbo',
+  'pixverse-c1-v6|V7': 'pixverse-c1-v6-v7',
+  'seedance|2.0': 'seedance-2-0',
+  'wan-3-0|3.0': 'wan-3-0-3-0',
+};
+
 function modelUrlForRow(r, models) {
+  const variantSlug = VARIANT_MODEL_SLUGS[`${r.brand}|${r.version || ''}`];
+  if (variantSlug) {
+    return {
+      name: `${r.brand_name || r.brand} ${r.version || ''}`.trim(),
+      url: `https://take.hk/en/models/${variantSlug}/`,
+      slug: variantSlug,
+    };
+  }
   const byBrandVer = models.find((m) => m.brand === r.brand && String(m.version || '') === String(r.version || ''));
   if (byBrandVer) return { name: byBrandVer.name, url: byBrandVer.url_en, slug: byBrandVer.slug };
   const byBrand = models.find((m) => m.brand === r.brand);
@@ -396,6 +416,49 @@ export function buildReadme(modelsPayload, pricingPayload, meta) {
     );
   }
 
+
+  // Table 4: Full registry by currency pool (all rows, incl. verifying) —
+  // absorbed from the Take backup edition so every tracked row is visible,
+  // not only the priced subset. Non-verified rows never carry a figure.
+  const METER_LABELS = { api: 'API list', sub: 'Subscription derived', floor: 'Web-plan floor (reference)' };
+  const registrySections = [];
+  for (const currency of ['USD', 'CNY']) {
+    const poolRows = [...rows]
+      .filter((r) => r.currency === currency)
+      .sort((a, b) =>
+        `${a.brand_name}|${a.version}|${a.platform_id}|${a.resolution}`.localeCompare(
+          `${b.brand_name}|${b.version}|${b.platform_id}|${b.resolution}`
+        )
+      );
+    const lines = [
+      '| Model | Platform | Res | Meter | 5s Clip | 15s Clip | Status | Checked | Source |',
+      '|---|---|---|---|---:|---:|---|---|---|',
+    ];
+    for (const r of poolRows) {
+      const m = modelUrlForRow(r, models);
+      const modelName = `${r.brand_name || r.brand} ${r.version || ''}`.trim();
+      let c5, c15, checked;
+      if (r.status !== 'verified') {
+        c5 = c15 = 'verifying';
+        checked = 'verifying';
+      } else {
+        const v5 = r.per_clip_5s_main ?? r.per_clip_5s_entry;
+        const v15 = r.per_clip_15s_main ?? r.per_clip_15s_entry;
+        c5 = v5 != null ? fmtMoney(r.currency, v5) : '—';
+        c15 = v15 != null ? fmtMoney(r.currency, v15) : '—';
+        checked = escMd(r.verified_date || '—');
+      }
+      const status = r.stale ? `${r.status} · ${r.stale}` : r.status;
+      const src = safeUrl(r.source_url);
+      lines.push(
+        `| [${escMd(modelName)}](${m.url}) | ${escMd(platformLabel(r))} | ${escMd(r.resolution || '—')} | ${METER_LABELS[r.meter] || escMd(r.meter)} | ${c5} | ${c15} | ${escMd(status)} | ${checked} | ${src ? `[Source](${src})` : '—'} |`
+      );
+    }
+    registrySections.push(
+      `### ${currency} Pool (${poolRows.length} Rows)\n\n<details>\n<summary>Expand all ${poolRows.length} ${currency} registry rows</summary>\n\n${lines.join('\n')}\n\n</details>`
+    );
+  }
+
   return `# AI Video Model Pricing Index — by TAKE.HK
 
 > **Open, daily-synced, dual-source verified per-clip pricing benchmark for generative AI video models** — powered by **[TAKE.HK](https://take.hk/en/)** (East-to-West AI Filmmaking Intelligence).
@@ -404,7 +467,8 @@ export function buildReadme(modelsPayload, pricingPayload, meta) {
 > - **Free public JSON API (no key required)**: [take.hk/api/pricing](https://take.hk/api/pricing) · [take.hk/api/models](https://take.hk/api/models) · [take.hk/api/calculate](https://take.hk/api/calculate)
 > - **BYOK multi-model node canvas (zero markup)**: [TakeSet (set.take.hk)](https://set.take.hk/)
 > - **36-lesson model-agnostic filmmaking curriculum**: [TAKE Academy](https://take.hk/en/academy/course/)
-> - **Data snapshot**: \`${updated}\` · **Tracked models**: \`${meta.models_count}\` · **Registry rows**: \`${meta.rows_total}\` (\`${meta.rows_verified}\` verified) · **Calculation core**: \`${meta.calc_version}\` (SHA-256 \`${meta.pricing_core_sha256_16}\`)
+> - **Data snapshot**: \`${updated}\` · **Tracked models**: \`${meta.models_count}\` · **Registry rows**: \`${meta.rows_total}\` (\`${meta.rows_verified}\` verified, \`${meta.rows_total - meta.rows_verified}\` verifying) · **Calculation core**: \`${meta.calc_version}\` (SHA-256 \`${meta.pricing_core_sha256_16}\`)
+> - **Cite as**: "Take (take.hk), TAKE123, checked <verified_date>" — keep the currency and spec (e.g. 15s 1080p per clip). Prices are third-party platform prices compared by Take; Take does not sell generation credits.
 
 ---
 
@@ -453,7 +517,34 @@ ${fullLines.join('\n')}
 
 ---
 
-## 4. Quick Start: Open Cost Solver & Public API
+## 4. Full Registry by Currency Pool (${rows.length} Rows)
+
+Every tracked row, split by currency pool (USD and CNY are never converted).
+Only \`status=verified\` rows show a price; rows still being checked read
+**verifying** and carry no figure. A verified row shows "—" when its figure
+is starting-at/floor, flagged for recheck, has no stated resolution, or is
+\`expired\` (checked more than 7 days ago; expired figures never enter a
+lowest judgement).
+
+${registrySections.join('\n\n')}
+
+### CNY Pool Recheck Note (2026-12-19)
+
+A 2026-12-19 recheck refreshed 9 CNY rows, now in this snapshot with a
+fresh \`verified_date\`: HappyWan via Aliyun Bailian ¥0.60/s (720p) and
+¥1.20/s (1080p); MiniMax H3 via MiniMax Official API (CN) ¥0.50/s (768p)
+and ¥0.80/s (2K); MiniMax H3 Max (CN) ¥0.50/s (768p); MiniMax Hailuo-2.3
+(CN) ¥3.50 per 6s 1080p clip (per-clip billing, no 5s/15s extrapolation);
+MiniMax H3 via Aliyun Bailian ¥0.50/s (768p) and ¥0.80/s (2K); Seedance 2.5
+via Jimeng (CN) ¥0.16/s kept as a "starting at" / membership-tier
+reference with no per-clip figure. Xiaoyunque promotional rates have
+expired and stay \`expired\`. Before the refresh these rows were \`expired\`
+and showed no figure. See
+[\`METHODOLOGY.md\`](./METHODOLOGY.md) §6.
+
+---
+
+## 5. Quick Start: Open Cost Solver & Public API
 
 ### Fetch Live Prices via \`curl\`
 
@@ -479,7 +570,7 @@ See runnable examples in [\`examples/cost_solver_demo.mjs\`](./examples/cost_sol
 
 ---
 
-## 5. Verification & Local Development
+## 6. Verification & Local Development
 
 \`\`\`bash
 npm test          # run pricing-core & sync validation tests (Node >= 20, zero deps)
@@ -489,7 +580,7 @@ npm run sync      # pull fresh snapshot from https://take.hk/api/pricing & regen
 
 ---
 
-## 6. Ecosystem & Citation
+## 7. Ecosystem & Citation
 
 - **TAKE.HK (Main Hub — English)**: [https://take.hk/en/](https://take.hk/en/) · **中文**: [https://take.hk/zh/](https://take.hk/zh/)
 - **TAKE123 Live Compare**: [https://take.hk/en/take123/](https://take.hk/en/take123/)

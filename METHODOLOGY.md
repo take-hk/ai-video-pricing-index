@@ -63,3 +63,50 @@ Taxes, payment processor fees, and credit expiration policies are explicitly rep
 Found a stale tier or official price update?
 - Open an issue in this repository with the official pricing URL and screenshot/date, or
 - Browse the live change log at **[take.hk/en/take123/changelog/](https://take.hk/en/take123/changelog/)**.
+
+---
+
+## 5. Display Rules & Limits
+
+- Only `status=verified` rows show a price. Rows still being checked
+  (`unverified` / `conflict` / `pending`) read **verifying** and carry no figure.
+- A verified row shows "—" instead of a figure when the price is a
+  starting-at/floor figure, is flagged for recheck, has no stated resolution,
+  or was last checked more than 7 days ago (`expired` figures never enter a
+  lowest judgement or a range).
+- Subscription-derived figures assume the month's credits are fully used and
+  exclude retries, failed generations, taxes, payment fees and unused-credit
+  waste; your real cost per usable clip will be higher (see `tkCostSolve`).
+- Prices change often. The checked date and source link on each row are the
+  authority; confirm on the vendor's page before buying.
+- Take compares third-party platform prices and does not sell generation
+  credits. Some outbound links on take.hk are affiliate links; prices,
+  ordering and inclusion criteria are independent of any commercial
+  arrangement.
+
+## 6. CNY Pool Recheck Note (2026-12-19)
+
+A recheck of the CNY pool on 2026-12-19 refreshed **9 rows**, now carried in
+the synced snapshot with `verified_date: 2026-12-19` (`fresh`):
+
+- HappyWan via Aliyun Bailian: ¥0.60/s (720p), ¥1.20/s (1080p)
+- MiniMax H3 via MiniMax Official API (CN): ¥0.50/s (768p), ¥0.80/s (2K)
+- MiniMax H3 Max via MiniMax Official API (CN): ¥0.50/s (768p)
+- MiniMax Hailuo-2.3 via MiniMax Official API (CN): ¥3.50 per 6s 1080p clip
+  (per-clip billing, not per-second; no 5s/15s figure is extrapolated)
+- MiniMax H3 via Aliyun Bailian: ¥0.50/s (768p), ¥0.80/s (2K)
+- Seedance 2.5 via Jimeng (CN): ¥0.16/s, kept as a "starting at" /
+  membership-tier figure (reference only, never a lowest-price judgement,
+  no per-clip figure)
+
+The Xiaoyunque promotional rates have expired and stay `expired` with no
+figure. Before this refresh the 9 rows were `expired` (last checked
+2026-12-10/11) and showed no per-clip figure; they only became citable as
+verified once the main-site registry update landed and the daily sync picked
+up the fresh `verified_date`.
+
+## 7. Citation
+
+Cite as: "Take (take.hk), TAKE123, checked <verified_date>" — keep the
+currency and the spec (e.g. 15s 1080p per clip), and link the model page,
+e.g. https://take.hk/en/models/kling-4-0/ .
