@@ -1,6 +1,6 @@
 {
   "schema": "take-api-models/v1",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "count": 9,
   "note": "Verified per-clip ranges at 15s 1080p (status=verified, rechecked within 7 days); verifying = no verified figure at this spec. USD/CNY never converted.",
   "models": [
@@ -12,10 +12,10 @@
       "spec": "15s 1080p",
       "status": "verified",
       "usd_min": 5.73,
-      "usd_max": 16.89,
+      "usd_max": 14.25,
       "cny_min": null,
       "cny_max": null,
-      "plans": 8,
+      "plans": 5,
       "url": "https://take.hk/models/seedance-2-5/",
       "url_en": "https://take.hk/en/models/seedance-2-5/"
     },
@@ -105,7 +105,7 @@
       "usd_max": 7.2,
       "cny_min": 18,
       "cny_max": 18,
-      "plans": 7,
+      "plans": 4,
       "url": "https://take.hk/models/happywan/",
       "url_en": "https://take.hk/en/models/happywan/"
     },

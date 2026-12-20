@@ -6,7 +6,7 @@
 > - **Free public JSON API (no key required)**: [take.hk/api/pricing](https://take.hk/api/pricing) · [take.hk/api/models](https://take.hk/api/models) · [take.hk/api/calculate](https://take.hk/api/calculate)
 > - **BYOK multi-model node canvas (zero markup)**: [TakeSet (set.take.hk)](https://set.take.hk/)
 > - **36-lesson model-agnostic filmmaking curriculum**: [TAKE Academy](https://take.hk/en/academy/course/)
-> - **Data snapshot**: `2026-12-19` · **Tracked models**: `9` · **Registry rows**: `146` (`95` verified, `51` verifying) · **Calculation core**: `pricing-core/v1` (SHA-256 `537b0624484b592d`)
+> - **Data snapshot**: `2026-12-20` · **Tracked models**: `9` · **Registry rows**: `146` (`95` verified, `51` verifying) · **Calculation core**: `pricing-core/v1` (SHA-256 `537b0624484b592d`)
 > - **Cite as**: "Take (take.hk), TAKE123, checked <verified_date>" — keep the currency and spec (e.g. 15s 1080p per clip). Prices are third-party platform prices compared by Take; Take does not sell generation credits.
 
 ---
@@ -31,13 +31,13 @@ All ranges reflect `status=verified` rows re-checked within 7 days at each model
 
 | Model | Spec | USD / Clip | CNY / Clip | Verified Plans | Status | Live Page |
 |---|---|---:|---:|---:|---|---|
-| **[Seedance 2.5](https://take.hk/en/models/seedance-2-5/)** | 15s 1080p | $5.73 – $16.89 | _verifying_ | 8 | verified | [Compare →](https://take.hk/en/models/seedance-2-5/) |
+| **[Seedance 2.5](https://take.hk/en/models/seedance-2-5/)** | 15s 1080p | $5.73 – $14.25 | _verifying_ | 5 | verified | [Compare →](https://take.hk/en/models/seedance-2-5/) |
 | **[Kling 4.0](https://take.hk/en/models/kling-4-0/)** | 15s 1080p | $2.37 – $4.70 | _verifying_ | 5 | verified | [Compare →](https://take.hk/en/models/kling-4-0/) |
 | **[Veo 3.1](https://take.hk/en/models/veo-3-1/)** | 15s 1080p | $1.20 – $6.30 | _verifying_ | 6 | verified | [Compare →](https://take.hk/en/models/veo-3-1/) |
 | **[MAGI-2](https://take.hk/en/models/magi-2/)** | 15s 1080p | $1.20 | _verifying_ | 1 | verified | [Compare →](https://take.hk/en/models/magi-2/) |
 | **[Ray 3.2](https://take.hk/en/models/ray-3-2/)** | 15s 1080p | $2.40 – $3.60 | _verifying_ | 3 | verified | [Compare →](https://take.hk/en/models/ray-3-2/) |
 | **[Gen-4.5](https://take.hk/en/models/gen-4-5/)** | 15s 1080p | _verifying_ | _verifying_ | 0 | verifying (0 price) | [Compare →](https://take.hk/en/models/gen-4-5/) |
-| **[HappyWan](https://take.hk/en/models/happywan/)** | 15s 1080p | $3.00 – $7.20 | ¥18.00 | 7 | verified | [Compare →](https://take.hk/en/models/happywan/) |
+| **[HappyWan](https://take.hk/en/models/happywan/)** | 15s 1080p | $3.00 – $7.20 | ¥18.00 | 4 | verified | [Compare →](https://take.hk/en/models/happywan/) |
 | **[MiniMax H3](https://take.hk/en/models/minimax-h3/)** | 15s 768p | $0.84 – $1.26 | ¥7.50 | 6 | verified | [Compare →](https://take.hk/en/models/minimax-h3/) |
 | **[FLUX 3.1 Video](https://take.hk/en/models/flux-3-1-video/)** | 15s 1080p | _verifying_ | _verifying_ | 0 | verifying (0 price) | [Compare →](https://take.hk/en/models/flux-3-1-video/) |
 
@@ -78,16 +78,12 @@ Each table isolates **one currency + one billing meter** so comparisons are stri
 | [Ray 3.2](https://take.hk/en/models/ray-3-2/) | 720p | Luma Dream Machine | $0.20 | **$0.60** | `best` | 2026-12-14 | [Official](https://lumalabs.ai/pricing) |
 | [MiniMax H3](https://take.hk/en/models/minimax-h3/) | 768p | Luma Dream Machine | $0.28 | **$0.84** | `best` | 2026-12-14 | [Official](https://lumalabs.ai/pricing) |
 | [MiniMax H3](https://take.hk/en/models/minimax-h3/) | 2k | Luma Dream Machine | $0.46 | **$1.38** | `best` | 2026-12-14 | [Official](https://lumalabs.ai/pricing) |
-| [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | 720p | Higgsfield (Sub) | $0.52 | **$1.56** | `best` | 2026-12-12 | [Official](https://higgsfield.ai/pricing.md) |
 | [MiniMax H3 Max](https://take.hk/en/models/minimax-h3-max/) | 1080p | Luma Dream Machine | $0.56 | **$1.68** | `best` | 2026-12-14 | [Official](https://lumalabs.ai/pricing) |
 | [Gen-4.5](https://take.hk/en/models/gen-4-5/) | 720p | Runway (Sub) | $0.60 | **$1.80** | `best` | 2026-12-14 | [Official](https://runway.com/pricing) |
-| [HappyWan](https://take.hk/en/models/happywan/) | 720p | Higgsfield (Sub) | $0.73 | **$2.19** | `best` | 2026-12-12 | [Official](https://higgsfield.ai/pricing.md) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | 720p | Luma Dream Machine | $0.78 | **$2.34** | `best` | 2026-12-14 | [Official](https://lumalabs.ai/pricing) |
 | [Kling 4.0](https://take.hk/en/models/kling-4-0/) | 1080p | Luma Dream Machine | $0.79 | **$2.37** | `best` | 2026-12-14 | [Official](https://lumalabs.ai/pricing) |
 | [Ray 3.2](https://take.hk/en/models/ray-3-2/) | 1080p | Luma Dream Machine | $0.80 | **$2.40** | `best` | 2026-12-14 | [Official](https://lumalabs.ai/pricing) |
 | [HappyWan](https://take.hk/en/models/happywan/) | 1080p | Runway (Sub) | $1.00 | **$3.00** | `best` | 2026-12-14 | [Official](https://runway.com/pricing) |
-| [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | 1080p | Higgsfield (Sub) | $1.15 | **$3.44** | `best` | 2026-12-12 | [Official](https://higgsfield.ai/pricing.md) |
-| [Seedance 2.0](https://take.hk/en/models/seedance-2-0/) | 720p | Higgsfield (Sub) | $1.25 | **$3.75** | `best` | 2026-12-12 | [Official](https://higgsfield.ai/pricing.md) |
 | [Veo 3.1](https://take.hk/en/models/veo-3-1/) | 1080p | Luma Dream Machine | $1.40 | **$4.20** | `best` | 2026-12-14 | [Official](https://lumalabs.ai/pricing) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | 1080p | Luma Dream Machine | $1.91 | **$5.73** | `best` | 2026-12-14 | [Official](https://lumalabs.ai/pricing) |
 
@@ -103,12 +99,12 @@ Each table isolates **one currency + one billing meter** so comparisons are stri
 
 ---
 
-## 3. Full Verified Pricing Matrix (54 Priced Rows)
+## 3. Full Verified Pricing Matrix (47 Priced Rows)
 
 Machine-readable exports: [`data/pricing-verified.csv`](./data/pricing-verified.csv) · [`data/pricing.json`](./data/pricing.json) · [Live API](https://take.hk/api/pricing)
 
 <details>
-<summary>Expand all 54 verified priced rows (USD &amp; CNY, API &amp; Subscription)</summary>
+<summary>Expand all 47 verified priced rows (USD &amp; CNY, API &amp; Subscription)</summary>
 
 | Model | Platform | Pool | Res | 5s (Main / Entry) | 15s (Main / Entry) | Verified | Source |
 |---|---|---|---|---:|---:|---|---|
@@ -120,8 +116,6 @@ Machine-readable exports: [`data/pricing-verified.csv`](./data/pricing-verified.
 | [MiniMax H3](https://take.hk/en/models/minimax-h3/) | MiniMax Official API (CN) | CNY · api | 2k | ¥4.00 | ¥12.00 | 2026-12-19 | [Link](https://platform.minimax.cn/docs/pricing/overview) |
 | [MiniMax H3](https://take.hk/en/models/minimax-h3/) | MiniMax Official API (CN) | CNY · api | 768p | ¥2.50 | ¥7.50 | 2026-12-19 | [Link](https://platform.minimax.cn/docs/pricing/overview) |
 | [Gen-4.5](https://take.hk/en/models/gen-4-5/) | Runway (Sub) | USD · sub | 720p | $0.93 | $2.80 | 2026-12-14 | [Link](https://runway.com/pricing) |
-| [HappyWan](https://take.hk/en/models/happywan/) | Higgsfield (Sub) | USD · sub | 1080p | $1.66 | $4.98 | 2026-12-12 | [Link](https://higgsfield.ai/pricing.md) |
-| [HappyWan](https://take.hk/en/models/happywan/) | Higgsfield (Sub) | USD · sub | 720p | $0.86 | $2.58 | 2026-12-12 | [Link](https://higgsfield.ai/pricing.md) |
 | [HappyWan](https://take.hk/en/models/happywan/) | Runway (Sub) | USD · sub | 1080p | $1.56 | $4.67 | 2026-12-14 | [Link](https://runway.com/pricing) |
 | [Kling 4.0](https://take.hk/en/models/kling-4-0/) | Luma Dream Machine | USD · sub | 1080p | $0.89 | $2.67 | 2026-12-14 | [Link](https://lumalabs.ai/pricing) |
 | [Kling 4.0](https://take.hk/en/models/kling-4-0/) | Pika | USD · sub | 1080p | $1.27 | $3.80 | 2026-12-18 | [Link](https://pika.art/pricing) |
@@ -149,9 +143,6 @@ Machine-readable exports: [`data/pricing-verified.csv`](./data/pricing-verified.
 | [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | PixVerse | USD · api | 720p | $0.35 | $1.06 | 2026-12-16 | [Link](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0) |
 | [Ray 3.2](https://take.hk/en/models/ray-3-2/) | Luma Dream Machine | USD · sub | 1080p | $0.90 | $2.70 | 2026-12-14 | [Link](https://lumalabs.ai/pricing) |
 | [Ray 3.2](https://take.hk/en/models/ray-3-2/) | Luma Dream Machine | USD · sub | 720p | $0.23 | $0.68 | 2026-12-14 | [Link](https://lumalabs.ai/pricing) |
-| [Seedance 2.0](https://take.hk/en/models/seedance-2-0/) | Higgsfield (Sub) | USD · sub | 720p | $1.48 | $4.42 | 2026-12-12 | [Link](https://higgsfield.ai/pricing.md) |
-| [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Higgsfield (Sub) | USD · sub | 1080p | $3.93 | $11.80 | 2026-12-12 | [Link](https://higgsfield.ai/pricing.md) |
-| [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Higgsfield (Sub) | USD · sub | 720p | $1.72 | $5.16 | 2026-12-12 | [Link](https://higgsfield.ai/pricing.md) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Luma Dream Machine | USD · sub | 1080p | $2.15 | $6.45 | 2026-12-14 | [Link](https://lumalabs.ai/pricing) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Luma Dream Machine | USD · sub | 720p | $0.88 | $2.63 | 2026-12-14 | [Link](https://lumalabs.ai/pricing) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Pika | USD · sub | 1080p | $3.17 | $9.50 | 2026-12-14 | [Link](https://pika.art/pricing) |
@@ -164,8 +155,6 @@ Machine-readable exports: [`data/pricing-verified.csv`](./data/pricing-verified.
 | [Veo 3.1 Standard](https://take.hk/en/models/veo-3-1/) | Google Gemini API (Standard) | USD · api | 4K | $3.00 | $9.00 | 2026-12-14 | [Link](https://cloud.google.com/model-garden/pricing) |
 | [Veo 3.1 Standard](https://take.hk/en/models/veo-3-1/) | Google Gemini API (Standard) | USD · api | 720p | $2.00 | $6.00 | 2026-12-14 | [Link](https://cloud.google.com/model-garden/pricing) |
 | [Veo 3.1](https://take.hk/en/models/veo-3-1/) | Luma Dream Machine | USD · sub | 1080p | $1.57 | $4.72 | 2026-12-14 | [Link](https://lumalabs.ai/pricing) |
-| [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | Higgsfield (Sub) | USD · sub | 1080p | $1.35 | $4.06 | 2026-12-12 | [Link](https://higgsfield.ai/pricing.md) |
-| [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | Higgsfield (Sub) | USD · sub | 720p | $0.61 | $1.84 | 2026-12-12 | [Link](https://higgsfield.ai/pricing.md) |
 
 </details>
 
@@ -191,8 +180,8 @@ lowest judgement).
 | [Gen 4.5](https://take.hk/en/models/gen-4-5/) | Runway (Sub) | 720p | Subscription derived | $0.93 | $2.80 | verified · review | 2026-12-14 | [Source](https://runway.com/pricing) |
 | [HappyWan 标准版](https://take.hk/en/models/happywan/) | fal.ai | 1080p | API list | — | — | verified · expired | 2026-12-10 | [Source](https://fal.ai/models/alibaba/happy-wan/image-to-video) |
 | [HappyWan 标准版](https://take.hk/en/models/happywan/) | fal.ai | 720p | API list | — | — | verified · expired | 2026-12-10 | [Source](https://fal.ai/models/alibaba/happy-wan/image-to-video) |
-| [HappyWan 标准版](https://take.hk/en/models/happywan/) | Higgsfield (Sub) | 1080p | Subscription derived | $1.66 | $4.98 | verified · review | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
-| [HappyWan 标准版](https://take.hk/en/models/happywan/) | Higgsfield (Sub) | 720p | Subscription derived | $0.86 | $2.58 | verified · review | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
+| [HappyWan 标准版](https://take.hk/en/models/happywan/) | Higgsfield (Sub) | 1080p | Subscription derived | — | — | verified · expired | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
+| [HappyWan 标准版](https://take.hk/en/models/happywan/) | Higgsfield (Sub) | 720p | Subscription derived | — | — | verified · expired | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
 | [HappyWan 标准版](https://take.hk/en/models/happywan/) | Invideo AI | — | Subscription derived | verifying | verifying | unverified · expired | verifying | [Source](https://invideo.io/help/billing/video-model-pricing/) |
 | [HappyWan 标准版](https://take.hk/en/models/happywan/) | OiiOii | 1080p | Subscription derived | — | — | verified · expired | 2026-12-11 | [Source](https://www.oiioii.ai/price) |
 | [HappyWan 标准版](https://take.hk/en/models/happywan/) | OiiOii | 720p | Subscription derived | — | — | verified · expired | 2026-12-11 | [Source](https://www.oiioii.ai/price) |
@@ -221,7 +210,7 @@ lowest judgement).
 | [Kling 4.5 Preview](https://take.hk/en/models/kling-model-4-5-preview/) | Runway Dev API | 480p | API list | $0.33 | $0.99 | verified · review | 2026-12-15 | [Source](https://dev.runwayml.com/) |
 | [MAGI 2](https://take.hk/en/models/magi-2/) | fal.ai | 1080p | API list | — | — | verified · expired | 2026-12-11 | [Source](https://fal.ai/models/sand-ai/magi-2/text-to-video) |
 | [MAGI 2](https://take.hk/en/models/magi-2/) | Higgsfield API | 1080p | API list | verifying | verifying | pending · expired | verifying | [Source](https://open.higgsfield.ai/models/sand/magi-2/text-to-video/api-reference) |
-| [MAGI 2](https://take.hk/en/models/magi-2/) | Higgsfield (Sub) | 1080p | Subscription derived | verifying | verifying | pending · review | verifying | [Source](https://higgsfield.ai/pricing.md) |
+| [MAGI 2](https://take.hk/en/models/magi-2/) | Higgsfield (Sub) | 1080p | Subscription derived | verifying | verifying | pending · expired | verifying | [Source](https://higgsfield.ai/pricing.md) |
 | [MAGI 2](https://take.hk/en/models/magi-2/) | Invideo AI | 1080p | Subscription derived | — | — | verified · expired | 2026-12-11 | [Source](https://invideo.io/help/billing/video-model-pricing/) |
 | [MAGI 2](https://take.hk/en/models/magi-2/) | OiiOii | 1080p | Subscription derived | — | — | verified · expired | 2026-12-11 | [Source](https://www.oiioii.ai/price) |
 | [MAGI 2](https://take.hk/en/models/magi-2/) | OpenArt | 1080p | Subscription derived | verifying | verifying | unverified · expired | verifying | [Source](https://openart.ai/ai-model/magi-2/) |
@@ -258,26 +247,26 @@ lowest judgement).
 | [PixVerse](https://take.hk/en/models/) | PixVerse | 1080p | Subscription derived | verifying | verifying | pending · expired | verifying | [Source](https://app.pixverse.ai/subscribe) |
 | [PixVerse](https://take.hk/en/models/) | PixVerse | 720p | Subscription derived | verifying | verifying | pending · expired | verifying | [Source](https://app.pixverse.ai/subscribe) |
 | [PixVerse](https://take.hk/en/models/) | PixVerse | 720p | Subscription derived | verifying | verifying | pending · expired | verifying | [Source](https://app.pixverse.ai/subscribe) |
-| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | fal.ai | 1080p | API list | $0.71 | $2.13 | verified · fresh | 2026-12-16 | [Source](https://fal.ai/models/pixverse/v7/text-to-video) |
-| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | fal.ai | 2k | API list | $1.33 | $4.00 | verified · fresh | 2026-12-16 | [Source](https://fal.ai/models/pixverse/v7/text-to-video) |
-| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | fal.ai | 480p | API list | $0.18 | $0.53 | verified · fresh | 2026-12-16 | [Source](https://fal.ai/models/pixverse/v7/text-to-video) |
-| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | fal.ai | 720p | API list | $0.36 | $1.07 | verified · fresh | 2026-12-16 | [Source](https://fal.ai/models/pixverse/v7/text-to-video) |
-| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | PixVerse | 1080p | API list | $0.71 | $2.13 | verified · fresh | 2026-12-16 | [Source](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0) |
-| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | PixVerse | 2k | API list | $1.33 | $4.00 | verified · fresh | 2026-12-16 | [Source](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0) |
-| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | PixVerse | 480p | API list | $0.18 | $0.54 | verified · fresh | 2026-12-16 | [Source](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0) |
-| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | PixVerse | 720p | API list | $0.35 | $1.06 | verified · fresh | 2026-12-16 | [Source](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0) |
+| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | fal.ai | 1080p | API list | $0.71 | $2.13 | verified · review | 2026-12-16 | [Source](https://fal.ai/models/pixverse/v7/text-to-video) |
+| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | fal.ai | 2k | API list | $1.33 | $4.00 | verified · review | 2026-12-16 | [Source](https://fal.ai/models/pixverse/v7/text-to-video) |
+| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | fal.ai | 480p | API list | $0.18 | $0.53 | verified · review | 2026-12-16 | [Source](https://fal.ai/models/pixverse/v7/text-to-video) |
+| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | fal.ai | 720p | API list | $0.36 | $1.07 | verified · review | 2026-12-16 | [Source](https://fal.ai/models/pixverse/v7/text-to-video) |
+| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | PixVerse | 1080p | API list | $0.71 | $2.13 | verified · review | 2026-12-16 | [Source](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0) |
+| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | PixVerse | 2k | API list | $1.33 | $4.00 | verified · review | 2026-12-16 | [Source](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0) |
+| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | PixVerse | 480p | API list | $0.18 | $0.54 | verified · review | 2026-12-16 | [Source](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0) |
+| [PixVerse V7](https://take.hk/en/models/pixverse-c1-v6-v7/) | PixVerse | 720p | API list | $0.35 | $1.06 | verified · review | 2026-12-16 | [Source](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0) |
 | [Ray](https://take.hk/en/models/ray-3-2/) | Luma Dream Machine | 1080p | Subscription derived | $0.90 | $2.70 | verified · review | 2026-12-14 | [Source](https://lumalabs.ai/pricing) |
 | [Ray](https://take.hk/en/models/ray-3-2/) | Luma Dream Machine | 720p | Subscription derived | $0.23 | $0.68 | verified · review | 2026-12-14 | [Source](https://lumalabs.ai/pricing) |
 | [Seedance 2.0 Mini](https://take.hk/en/models/seedance-2-5/) | ShineGenAI | — | Subscription derived | verifying | verifying | unverified · expired | verifying | [Source](https://shinegenai.com/faq) |
-| [Seedance 2.0](https://take.hk/en/models/seedance-2-0/) | Higgsfield (Sub) | 1080p | Subscription derived | verifying | verifying | pending · review | verifying | [Source](https://higgsfield.ai/pricing.md) |
-| [Seedance 2.0](https://take.hk/en/models/seedance-2-0/) | Higgsfield (Sub) | 720p | Subscription derived | $1.48 | $4.42 | verified · review | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
+| [Seedance 2.0](https://take.hk/en/models/seedance-2-0/) | Higgsfield (Sub) | 1080p | Subscription derived | verifying | verifying | pending · expired | verifying | [Source](https://higgsfield.ai/pricing.md) |
+| [Seedance 2.0](https://take.hk/en/models/seedance-2-0/) | Higgsfield (Sub) | 720p | Subscription derived | — | — | verified · expired | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
 | [Seedance 2.0](https://take.hk/en/models/seedance-2-0/) | VidoMuse | 1080p | Subscription derived | verifying | verifying | unverified · expired | verifying | [Source](https://www.vidomuse.com/) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Dreamina (Intl) | 720p | API list | — | — | verified · expired | 2026-12-10 | [Source](https://dreamina.capcut.com/pricing/dreamina-price) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | fal.ai | 1080p | API list | — | — | verified · expired | 2026-12-11 | [Source](https://fal.ai/models/bytedance/seedance-2.5/text-to-video) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | fal.ai | 720p | API list | — | — | verified · expired | 2026-12-11 | [Source](https://fal.ai/models/bytedance/seedance-2.5/text-to-video) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Higgsfield API | — | API list | verifying | verifying | pending · expired | verifying | [Source](https://open.higgsfield.ai/pricing) |
-| [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Higgsfield (Sub) | 1080p | Subscription derived | $3.93 | $11.80 | verified · review | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
-| [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Higgsfield (Sub) | 720p | Subscription derived | $1.72 | $5.16 | verified · review | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
+| [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Higgsfield (Sub) | 1080p | Subscription derived | — | — | verified · expired | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
+| [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Higgsfield (Sub) | 720p | Subscription derived | — | — | verified · expired | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Invideo AI | 1080p | Subscription derived | — | — | verified · expired | 2026-12-10 | [Source](https://invideo.io/pricing) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Invideo AI | 720p | Subscription derived | — | — | verified · expired | 2026-12-10 | [Source](https://invideo.io/pricing) |
 | [Seedance 2.5](https://take.hk/en/models/seedance-2-5/) | Kaiber | — | Subscription derived | verifying | verifying | unverified · expired | verifying | [Source](https://helpcenter.kaiber.ai/articles/7506552-how-to-create-videos-with-dialogue-and-sound-in-kaiber) |
@@ -309,8 +298,8 @@ lowest judgement).
 | [Veo 3.1](https://take.hk/en/models/veo-3-1/) | Veo 3 1 | 720p | API list | verifying | verifying | pending · expired | verifying | [Source](https://cloud.google.com/model-garden/pricing) |
 | [Veo 3.1](https://take.hk/en/models/veo-3-1/) | Veo 3 1 | 720p | API list | verifying | verifying | pending · expired | verifying | [Source](https://cloud.google.com/model-garden/pricing) |
 | [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | Higgsfield API | — | API list | verifying | verifying | pending · expired | verifying | [Source](https://open.higgsfield.ai/pricing) |
-| [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | Higgsfield (Sub) | 1080p | Subscription derived | $1.35 | $4.06 | verified · review | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
-| [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | Higgsfield (Sub) | 720p | Subscription derived | $0.61 | $1.84 | verified · review | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
+| [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | Higgsfield (Sub) | 1080p | Subscription derived | — | — | verified · expired | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
+| [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | Higgsfield (Sub) | 720p | Subscription derived | — | — | verified · expired | 2026-12-12 | [Source](https://higgsfield.ai/pricing.md) |
 | [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | Higgsfield (Sub) | — | API list | verifying | verifying | pending · expired | verifying | [Source](https://higgsfield.ai/pricing) |
 | [Wan 3.0](https://take.hk/en/models/wan-3-0-3-0/) | Pika | 720p | Subscription derived | — | — | verified · expired | 2026-12-10 | [Source](https://pika.art/pricing) |
 
