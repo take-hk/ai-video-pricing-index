@@ -1,8 +1,8 @@
 model_slug,model_name,brand,version,platform_id,platform_name,currency,meter,resolution,status,stale,verified_date,starting_at,per_clip_5s_entry,per_clip_5s_main,per_clip_5s_best,per_clip_15s_entry,per_clip_15s_main,per_clip_15s_best,source_url,take_model_url
-gen-4-5,Gen-4.5,gen,4.5,runway,Runway (Sub),USD,sub,720p,verified,fresh,2026-12-24,false,1.44,0.9333,0.6,4.32,2.8,1.8,https://runway.com/pricing,https://take.hk/en/models/gen-4-5/
-kling-4-0,Kling 4.0,kling-model,4.0,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-24,false,1.185,0.8888,0.79,3.555,2.6662,2.37,https://lumalabs.ai/pricing,https://take.hk/en/models/kling-4-0/
-kling-4-0,Kling 4.0,kling-model,4.0,pika,Pika,USD,sub,1080p,verified,fresh,2026-12-24,false,1.5667,1.2654,,4.7,3.7962,,https://pika.art/pricing,https://take.hk/en/models/kling-4-0/
-kling-4-0,Kling 4.0,kling-model,4.0,runway,Runway (Sub),USD,sub,1080p,verified,fresh,2026-12-24,false,2.832,1.8356,1.18,8.496,5.5067,3.54,https://runway.com/pricing,https://take.hk/en/models/kling-4-0/
+gen-4-5,Gen-4.5,gen,4.5,runway,Runway (Sub),USD,sub,720p,verified,fresh,2026-12-25,false,1.44,0.9333,0.6,4.32,2.8,1.8,https://runway.com/pricing,https://take.hk/en/models/gen-4-5/
+kling-4-0,Kling 4.0,kling-model,4.0,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-25,false,1.185,0.8888,0.79,3.555,2.6662,2.37,https://lumalabs.ai/pricing,https://take.hk/en/models/kling-4-0/
+kling-4-0,Kling 4.0,kling-model,4.0,pika,Pika,USD,sub,1080p,verified,fresh,2026-12-25,false,1.5667,1.2654,,4.7,3.7962,,https://pika.art/pricing,https://take.hk/en/models/kling-4-0/
+kling-4-0,Kling 4.0,kling-model,4.0,runway,Runway (Sub),USD,sub,1080p,verified,fresh,2026-12-25,false,2.832,1.8356,1.18,8.496,5.5067,3.54,https://runway.com/pricing,https://take.hk/en/models/kling-4-0/
 kling-model-4-5-preview,Kling 4.5 Preview,kling-model,4.5 Preview,fal-ai,fal.ai,USD,api,1080p,verified,fresh,2026-12-23,false,1.23,1.23,,3.69,3.69,,https://fal.ai/models/kling/v4.5-preview/text-to-video,https://take.hk/en/models/kling-model-4-5-preview/
 kling-model-4-5-preview,Kling 4.5 Preview,kling-model,4.5 Preview,fal-ai,fal.ai,USD,api,480p,verified,fresh,2026-12-23,false,0.33,0.33,,0.99,0.99,,https://fal.ai/models/kling/v4.5-preview/text-to-video,https://take.hk/en/models/kling-model-4-5-preview/
 kling-model-4-5-preview,Kling 4.5 Preview,kling-model,4.5 Preview,higgsfield-api,Higgsfield API,USD,api,480p,verified,fresh,2026-12-23,false,0.245,0.245,,0.735,0.735,,https://open.higgsfield.ai/pricing,https://take.hk/en/models/kling-model-4-5-preview/
@@ -12,13 +12,13 @@ kling-model-4-5-preview,Kling 4.5 Preview,kling-model,4.5 Preview,kling,Kling (S
 kling-model-4-5-preview,Kling 4.5 Preview,kling-model,4.5 Preview,kling,Kling (Sub),USD,floor,480p,verified,expired,2026-12-15,true,,,,,,,https://app.klingai.com/global/membership/membership-plan,https://take.hk/en/models/kling-model-4-5-preview/
 magi-2,MAGI-2,magi,2,fal-ai,fal.ai,USD,api,1080p,verified,fresh,2026-12-23,false,0.5,0.5,,1.5,1.5,,https://fal.ai/models/sand-ai/magi-2/text-to-video,https://take.hk/en/models/magi-2/
 magi-2,MAGI-2,magi,2,sand-ai,Sand.ai,USD,api,1080p,verified,fresh,2026-12-23,false,0.4,0.4,,1.2,1.2,,https://platform.sand.ai/docs/model-pricing,https://take.hk/en/models/magi-2/
-magi-2,MAGI-2,magi,2,invideo-ai,Invideo AI,USD,sub,1080p,verified,fresh,2026-12-24,false,,,,,,,https://invideo.io/help/billing/video-model-pricing/,https://take.hk/en/models/magi-2/
+magi-2,MAGI-2,magi,2,invideo-ai,Invideo AI,USD,sub,1080p,verified,fresh,2026-12-25,false,,,,,,,https://invideo.io/help/billing/video-model-pricing/,https://take.hk/en/models/magi-2/
 magi-2,MAGI-2,magi,2,oiioii,OiiOii,USD,sub,1080p,verified,fresh,2026-12-23,false,,,,,,,https://www.oiioii.ai/price,https://take.hk/en/models/magi-2/
 minimax-h3-max-turbo,MiniMax H3 Max Turbo,minimax,H3 Max Turbo,fal-ai,fal.ai,USD,api,768p,verified,fresh,2026-12-23,false,0.2,0.2,,0.6,0.6,,https://fal.ai/minimax-h3-max,https://take.hk/en/models/minimax-h3-max-turbo/
 minimax-h3-max,MiniMax H3 Max,minimax,H3 Max,minimax-api-cn,MiniMax Official API (CN),CNY,api,768p,verified,review,2026-12-19,false,2.5,2.5,,7.5,7.5,,https://platform.minimax.cn/docs/pricing/overview,https://take.hk/en/models/minimax-h3-max/
 minimax-h3-max,MiniMax H3 Max,minimax,H3 Max,fal-ai,fal.ai,USD,api,1080p,verified,fresh,2026-12-23,false,0.8,0.8,,2.4,2.4,,https://fal.ai/minimax-h3-max,https://take.hk/en/models/minimax-h3-max/
 minimax-h3-max,MiniMax H3 Max,minimax,H3 Max,fal-ai,fal.ai,USD,api,768p,verified,fresh,2026-12-23,false,0.4,0.4,,1.2,1.2,,https://fal.ai/minimax-h3-max,https://take.hk/en/models/minimax-h3-max/
-minimax-h3-max,MiniMax H3 Max,minimax,H3 Max,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-24,false,0.84,0.63,0.56,2.52,1.89,1.68,https://lumalabs.ai/pricing,https://take.hk/en/models/minimax-h3-max/
+minimax-h3-max,MiniMax H3 Max,minimax,H3 Max,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-25,false,0.84,0.63,0.56,2.52,1.89,1.68,https://lumalabs.ai/pricing,https://take.hk/en/models/minimax-h3-max/
 minimax-h3-max,MiniMax H3 Max,minimax,H3 Max,oiioii,OiiOii,USD,sub,768p,verified,fresh,2026-12-23,false,,,,,,,https://www.oiioii.ai/price,https://take.hk/en/models/minimax-h3-max/
 minimax-h3,MiniMax H3,minimax,H3,aliyun-bailian,Aliyun Bailian,CNY,api,2k,verified,review,2026-12-19,false,4,4,,12,12,,https://help.aliyun.com/en/model-studio/minimax-h3,https://take.hk/en/models/minimax-h3/
 minimax-h3,MiniMax H3,minimax,H3,aliyun-bailian,Aliyun Bailian,CNY,api,768p,verified,review,2026-12-19,false,2.5,2.5,,7.5,7.5,,https://help.aliyun.com/en/model-studio/minimax-h3,https://take.hk/en/models/minimax-h3/
@@ -28,14 +28,14 @@ minimax-h3,MiniMax H3,minimax,H3,fal-ai,fal.ai,USD,api,2k,verified,fresh,2026-12
 minimax-h3,MiniMax H3,minimax,H3,fal-ai,fal.ai,USD,api,768p,verified,fresh,2026-12-23,false,0.3,0.3,,0.9,0.9,,https://fal.ai/models/minimax/h3/text-to-video,https://take.hk/en/models/minimax-h3/
 minimax-h3,MiniMax H3,minimax,H3,minimax-hailuo-h3,MiniMax Hailuo H3,USD,api,2k,verified,fresh,2026-12-23,false,0.65,0.65,,1.95,1.95,,https://platform.minimax.io/docs/pricing/overview,https://take.hk/en/models/minimax-h3/
 minimax-h3,MiniMax H3,minimax,H3,minimax-hailuo-h3,MiniMax Hailuo H3,USD,api,768p,verified,fresh,2026-12-23,false,0.4,0.4,,1.2,1.2,,https://platform.minimax.io/docs/pricing/overview,https://take.hk/en/models/minimax-h3/
-minimax-h3,MiniMax H3,minimax,H3,hailuo-ai,Hailuo AI,USD,sub,2k,verified,fresh,2026-12-24,false,0.8994,0.7332,,2.6982,2.1996,,https://hailuoai.video/subscribe,https://take.hk/en/models/minimax-h3/
-minimax-h3,MiniMax H3,minimax,H3,luma,Luma Dream Machine,USD,sub,2k,verified,fresh,2026-12-24,false,0.69,0.5175,0.46,2.07,1.5525,1.38,https://lumalabs.ai/pricing,https://take.hk/en/models/minimax-h3/
-minimax-h3,MiniMax H3,minimax,H3,luma,Luma Dream Machine,USD,sub,768p,verified,fresh,2026-12-24,false,0.42,0.315,0.28,1.26,0.945,0.84,https://lumalabs.ai/pricing,https://take.hk/en/models/minimax-h3/
+minimax-h3,MiniMax H3,minimax,H3,hailuo-ai,Hailuo AI,USD,sub,2k,verified,fresh,2026-12-25,false,0.8994,0.7332,,2.6982,2.1996,,https://hailuoai.video/subscribe,https://take.hk/en/models/minimax-h3/
+minimax-h3,MiniMax H3,minimax,H3,luma,Luma Dream Machine,USD,sub,2k,verified,fresh,2026-12-25,false,0.69,0.5175,0.46,2.07,1.5525,1.38,https://lumalabs.ai/pricing,https://take.hk/en/models/minimax-h3/
+minimax-h3,MiniMax H3,minimax,H3,luma,Luma Dream Machine,USD,sub,768p,verified,fresh,2026-12-25,false,0.42,0.315,0.28,1.26,0.945,0.84,https://lumalabs.ai/pricing,https://take.hk/en/models/minimax-h3/
 minimax-h3,MiniMax H3,minimax,H3,oiioii,OiiOii,USD,sub,2k,verified,fresh,2026-12-23,false,,,,,,,https://www.oiioii.ai/price,https://take.hk/en/models/minimax-h3/
 minimax-h3,MiniMax H3,minimax,H3,oiioii,OiiOii,USD,sub,768p,verified,fresh,2026-12-23,false,,,,,,,https://www.oiioii.ai/price,https://take.hk/en/models/minimax-h3/
-minimax-h3,MiniMax H3,minimax,H3,pika,Pika,USD,sub,768p,verified,fresh,2026-12-24,false,0.1667,0.1346,,0.5,0.4038,,https://pika.art/pricing,https://take.hk/en/models/minimax-h3/
-minimax-h3,MiniMax H3,minimax,H3,topview,Topview,USD,sub,2k,verified,fresh,2026-12-24,false,,,,,,,https://topview.ai/pricing,https://take.hk/en/models/minimax-h3/
-minimax-h3,MiniMax H3,minimax,H3,topview,Topview,USD,sub,768p,verified,fresh,2026-12-24,false,,,,,,,https://topview.ai/pricing,https://take.hk/en/models/minimax-h3/
+minimax-h3,MiniMax H3,minimax,H3,pika,Pika,USD,sub,768p,verified,fresh,2026-12-25,false,0.1667,0.1346,,0.5,0.4038,,https://pika.art/pricing,https://take.hk/en/models/minimax-h3/
+minimax-h3,MiniMax H3,minimax,H3,topview,Topview,USD,sub,2k,verified,fresh,2026-12-25,false,,,,,,,https://topview.ai/pricing,https://take.hk/en/models/minimax-h3/
+minimax-h3,MiniMax H3,minimax,H3,topview,Topview,USD,sub,768p,verified,fresh,2026-12-25,false,,,,,,,https://topview.ai/pricing,https://take.hk/en/models/minimax-h3/
 minimax-h3,MiniMax Hailuo-2.3,minimax,Hailuo-2.3,minimax-api-cn,MiniMax Official API (CN),CNY,sub,1080p,verified,review,2026-12-19,false,,,,,,,https://platform.minimax.cn/docs/pricing/overview,https://take.hk/en/models/minimax-h3/
 pixverse-c1-v6-v7,PixVerse V7,pixverse-c1-v6,V7,fal-ai,fal.ai,USD,api,1080p,verified,expired,2026-12-16,false,,,,,,,https://fal.ai/models/pixverse/v7/text-to-video,https://take.hk/en/models/pixverse-c1-v6-v7/
 pixverse-c1-v6-v7,PixVerse V7,pixverse-c1-v6,V7,fal-ai,fal.ai,USD,api,2k,verified,expired,2026-12-16,false,,,,,,,https://fal.ai/models/pixverse/v7/text-to-video,https://take.hk/en/models/pixverse-c1-v6-v7/
@@ -45,8 +45,8 @@ pixverse-c1-v6-v7,PixVerse V7,pixverse-c1-v6,V7,pixverse,PixVerse,USD,api,1080p,
 pixverse-c1-v6-v7,PixVerse V7,pixverse-c1-v6,V7,pixverse,PixVerse,USD,api,2k,verified,expired,2026-12-16,false,,,,,,,https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0,https://take.hk/en/models/pixverse-c1-v6-v7/
 pixverse-c1-v6-v7,PixVerse V7,pixverse-c1-v6,V7,pixverse,PixVerse,USD,api,480p,verified,expired,2026-12-16,false,,,,,,,https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0,https://take.hk/en/models/pixverse-c1-v6-v7/
 pixverse-c1-v6-v7,PixVerse V7,pixverse-c1-v6,V7,pixverse,PixVerse,USD,api,720p,verified,expired,2026-12-16,false,,,,,,,https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0,https://take.hk/en/models/pixverse-c1-v6-v7/
-ray-3-2,Ray 3.2,ray,,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-24,false,1.2,0.9,0.8,3.6,2.7,2.4,https://lumalabs.ai/pricing,https://take.hk/en/models/ray-3-2/
-ray-3-2,Ray 3.2,ray,,luma,Luma Dream Machine,USD,sub,720p,verified,fresh,2026-12-24,false,0.3,0.225,0.2,0.9,0.675,0.6,https://lumalabs.ai/pricing,https://take.hk/en/models/ray-3-2/
+ray-3-2,Ray 3.2,ray,,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-25,false,1.2,0.9,0.8,3.6,2.7,2.4,https://lumalabs.ai/pricing,https://take.hk/en/models/ray-3-2/
+ray-3-2,Ray 3.2,ray,,luma,Luma Dream Machine,USD,sub,720p,verified,fresh,2026-12-25,false,0.3,0.225,0.2,0.9,0.675,0.6,https://lumalabs.ai/pricing,https://take.hk/en/models/ray-3-2/
 seedance-2-0,Seedance 2.0,seedance,2.0,higgsfield,Higgsfield (Sub),USD,sub,720p,verified,fresh,2026-12-23,false,2.1111,1.475,1.25,6.3333,4.425,3.75,https://higgsfield.ai/pricing.md,https://take.hk/en/models/seedance-2-0/
 seedance-2-5,Seedance 2.5,seedance,2.5,jimeng,Jimeng,CNY,api,,verified,review,2026-12-19,true,,,,,,,https://jimeng.jianying.com,https://take.hk/en/models/seedance-2-5/
 seedance-2-5,Seedance 2.5,seedance,2.5,xiaoyunque,Xiaoyunque,CNY,api,720p,verified,expired,2026-12-10,false,,,,,,,https://www.xiaoyunque.com/pricing,https://take.hk/en/models/seedance-2-5/
@@ -57,17 +57,17 @@ seedance-2-5,Seedance 2.5,seedance,2.5,fal-ai,fal.ai,USD,api,720p,verified,fresh
 seedance-2-5,Seedance 2.5,seedance,2.5,topview,Topview,USD,api,720p,verified,fresh,2026-12-23,false,0.6,0.6,,1.8,1.8,,https://topview.ai/pricing,https://take.hk/en/models/seedance-2-5/
 seedance-2-5,Seedance 2.5,seedance,2.5,higgsfield,Higgsfield (Sub),USD,sub,1080p,verified,fresh,2026-12-23,false,5.6296,3.9333,3.3333,16.8889,11.8,10,https://higgsfield.ai/pricing.md,https://take.hk/en/models/seedance-2-5/
 seedance-2-5,Seedance 2.5,seedance,2.5,higgsfield,Higgsfield (Sub),USD,sub,720p,verified,fresh,2026-12-23,false,2.463,1.7208,1.4583,7.3889,5.1625,4.375,https://higgsfield.ai/pricing.md,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.5,seedance,2.5,invideo-ai,Invideo AI,USD,sub,1080p,verified,fresh,2026-12-24,false,,,,,,,https://invideo.io/pricing,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.5,seedance,2.5,invideo-ai,Invideo AI,USD,sub,720p,verified,fresh,2026-12-24,false,,,,,,,https://invideo.io/pricing,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.5,seedance,2.5,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-24,false,2.865,2.1488,1.91,8.595,6.4463,5.73,https://lumalabs.ai/pricing,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.5,seedance,2.5,luma,Luma Dream Machine,USD,sub,720p,verified,fresh,2026-12-24,false,1.17,0.8775,0.78,3.51,2.6325,2.34,https://lumalabs.ai/pricing,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.5,seedance,2.5,invideo-ai,Invideo AI,USD,sub,1080p,verified,fresh,2026-12-25,false,,,,,,,https://invideo.io/pricing,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.5,seedance,2.5,invideo-ai,Invideo AI,USD,sub,720p,verified,fresh,2026-12-25,false,,,,,,,https://invideo.io/pricing,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.5,seedance,2.5,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-25,false,2.865,2.1488,1.91,8.595,6.4463,5.73,https://lumalabs.ai/pricing,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.5,seedance,2.5,luma,Luma Dream Machine,USD,sub,720p,verified,fresh,2026-12-25,false,1.17,0.8775,0.78,3.51,2.6325,2.34,https://lumalabs.ai/pricing,https://take.hk/en/models/seedance-2-5/
 seedance-2-5,Seedance 2.5,seedance,2.5,oiioii,OiiOii,USD,sub,1080p,verified,fresh,2026-12-23,false,,,,,,,https://www.oiioii.ai/price,https://take.hk/en/models/seedance-2-5/
 seedance-2-5,Seedance 2.5,seedance,2.5,oiioii,OiiOii,USD,sub,720p,verified,fresh,2026-12-23,false,,,,,,,https://www.oiioii.ai/price,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.5,seedance,2.5,pika,Pika,USD,sub,1080p,verified,fresh,2026-12-24,false,4.75,3.1667,,14.25,9.5,,https://pika.art/pricing,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.5,seedance,2.5,pika,Pika,USD,sub,720p,verified,fresh,2026-12-24,false,1.9333,1.5615,,5.8,4.6846,,https://pika.art/pricing,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.5,seedance,2.5,tapnow,TapNow,USD,sub,480p,verified,fresh,2026-12-24,false,1,1,,3,3,,https://app.tapnow.ai/pricing,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.5,seedance,2.5,viggle-ai,Viggle AI,USD,sub,1080p,verified,fresh,2026-12-24,false,,,,,,,https://viggle.ai/models/seedance-2-5,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.5,seedance,2.5,viggle-ai,Viggle AI,USD,sub,720p,verified,fresh,2026-12-24,false,,,,,,,https://viggle.ai/models/seedance-2-5,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.5,seedance,2.5,pika,Pika,USD,sub,1080p,verified,fresh,2026-12-25,false,4.75,3.1667,,14.25,9.5,,https://pika.art/pricing,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.5,seedance,2.5,pika,Pika,USD,sub,720p,verified,fresh,2026-12-25,false,1.9333,1.5615,,5.8,4.6846,,https://pika.art/pricing,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.5,seedance,2.5,tapnow,TapNow,USD,sub,480p,verified,fresh,2026-12-25,false,1,1,,3,3,,https://app.tapnow.ai/pricing,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.5,seedance,2.5,viggle-ai,Viggle AI,USD,sub,1080p,verified,fresh,2026-12-25,false,,,,,,,https://viggle.ai/models/seedance-2-5,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.5,seedance,2.5,viggle-ai,Viggle AI,USD,sub,720p,verified,fresh,2026-12-25,false,,,,,,,https://viggle.ai/models/seedance-2-5,https://take.hk/en/models/seedance-2-5/
 seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,volcengine,Volcengine Ark,CNY,api,1080p,verified,fresh,2026-12-23,false,6.1,6.1,,18.3,18.3,,https://ark.volcengine.com/region:cn-beijing/docs/model-pricing.md,https://take.hk/en/models/seedance-2-5/
 seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,volcengine,Volcengine Ark,CNY,api,720p,verified,fresh,2026-12-23,false,3,3,,9,9,,https://ark.volcengine.com/region:cn-beijing/docs/model-pricing.md,https://take.hk/en/models/seedance-2-5/
 seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,byteplus,Byteplus,USD,api,1080p,verified,fresh,2026-12-23,false,1.02,1.02,,3.06,3.06,,https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing.md,https://take.hk/en/models/seedance-2-5/
@@ -76,8 +76,8 @@ seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,kie-ai,Kie.ai,USD,api,1080p,v
 seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,kie-ai,Kie.ai,USD,api,720p,verified,fresh,2026-12-23,false,0.6875,0.6875,,2.0625,2.0625,,https://kie.ai/pricing,https://take.hk/en/models/seedance-2-5/
 seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,runway-dev,Runway Dev API,USD,api,1080p,verified,fresh,2026-12-23,false,1.3,1.3,,3.9,3.9,,https://dev.runway.com/pricing,https://take.hk/en/models/seedance-2-5/
 seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,runway-dev,Runway Dev API,USD,api,720p,verified,fresh,2026-12-23,false,0.65,0.65,,1.95,1.95,,https://dev.runway.com/pricing,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,pika,Pika,USD,sub,1080p,verified,fresh,2026-12-24,false,2.2167,2.2167,,6.65,6.65,,https://pika.art/model/seedance-2-6-flash,https://take.hk/en/models/seedance-2-5/
-seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,pika,Pika,USD,sub,720p,verified,fresh,2026-12-24,false,1.0769,1.0769,,3.2308,3.2308,,https://pika.art/model/seedance-2-6-flash,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,pika,Pika,USD,sub,1080p,verified,fresh,2026-12-25,false,2.2167,2.2167,,6.65,6.65,,https://pika.art/model/seedance-2-6-flash,https://take.hk/en/models/seedance-2-5/
+seedance-2-5,Seedance 2.6 Flash,seedance,2.6 Flash,pika,Pika,USD,sub,720p,verified,fresh,2026-12-25,false,1.0769,1.0769,,3.2308,3.2308,,https://pika.art/model/seedance-2-6-flash,https://take.hk/en/models/seedance-2-5/
 seedance-2-6,Seedance 2.6,seedance,2.6,volcengine,Volcengine Ark,CNY,api,1080p,verified,fresh,2026-12-23,false,18.7,18.7,,56.1,56.1,,https://ark.volcengine.com/region:cn-beijing/docs/model-pricing.md,https://take.hk/en/models/seedance-2-6/
 seedance-2-6,Seedance 2.6,seedance,2.6,volcengine,Volcengine Ark,CNY,api,720p,verified,fresh,2026-12-23,false,7.55,7.55,,22.65,22.65,,https://ark.volcengine.com/region:cn-beijing/docs/model-pricing.md,https://take.hk/en/models/seedance-2-6/
 seedance-2-6,Seedance 2.6,seedance,2.6,byteplus,Byteplus,USD,api,1080p,verified,fresh,2026-12-23,false,3.11,3.11,,9.33,9.33,,https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing.md,https://take.hk/en/models/seedance-2-6/
@@ -88,10 +88,10 @@ seedance-2-6,Seedance 2.6,seedance,2.6,kie-ai,Kie.ai,USD,api,1080p,verified,fres
 seedance-2-6,Seedance 2.6,seedance,2.6,kie-ai,Kie.ai,USD,api,720p,verified,fresh,2026-12-23,false,1.6625,1.6625,,4.9875,4.9875,,https://kie.ai/pricing,https://take.hk/en/models/seedance-2-6/
 seedance-2-6,Seedance 2.6,seedance,2.6,runway-dev,Runway Dev API,USD,api,1080p,verified,fresh,2026-12-23,false,3.6,3.6,,10.8,10.8,,https://dev.runway.com/pricing,https://take.hk/en/models/seedance-2-6/
 seedance-2-6,Seedance 2.6,seedance,2.6,runway-dev,Runway Dev API,USD,api,720p,verified,fresh,2026-12-23,false,1.6,1.6,,4.8,4.8,,https://dev.runway.com/pricing,https://take.hk/en/models/seedance-2-6/
-seedance-2-6,Seedance 2.6,seedance,2.6,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-24,false,2.2838,2.2838,,6.8513,6.8513,,https://lumalabs.ai/pricing,https://take.hk/en/models/seedance-2-6/
-seedance-2-6,Seedance 2.6,seedance,2.6,luma,Luma Dream Machine,USD,sub,720p,verified,fresh,2026-12-24,false,0.9225,0.9225,,2.7675,2.7675,,https://lumalabs.ai/pricing,https://take.hk/en/models/seedance-2-6/
-seedance-2-6,Seedance 2.6,seedance,2.6,pika,Pika,USD,sub,1080p,verified,fresh,2026-12-24,false,3.35,3.35,,10.05,10.05,,https://pika.art/model/seedance-2-6,https://take.hk/en/models/seedance-2-6/
-seedance-2-6,Seedance 2.6,seedance,2.6,pika,Pika,USD,sub,720p,verified,fresh,2026-12-24,false,1.6423,1.6423,,4.9269,4.9269,,https://pika.art/model/seedance-2-6,https://take.hk/en/models/seedance-2-6/
+seedance-2-6,Seedance 2.6,seedance,2.6,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-25,false,2.2838,2.2838,,6.8513,6.8513,,https://lumalabs.ai/pricing,https://take.hk/en/models/seedance-2-6/
+seedance-2-6,Seedance 2.6,seedance,2.6,luma,Luma Dream Machine,USD,sub,720p,verified,fresh,2026-12-25,false,0.9225,0.9225,,2.7675,2.7675,,https://lumalabs.ai/pricing,https://take.hk/en/models/seedance-2-6/
+seedance-2-6,Seedance 2.6,seedance,2.6,pika,Pika,USD,sub,1080p,verified,fresh,2026-12-25,false,3.35,3.35,,10.05,10.05,,https://pika.art/model/seedance-2-6,https://take.hk/en/models/seedance-2-6/
+seedance-2-6,Seedance 2.6,seedance,2.6,pika,Pika,USD,sub,720p,verified,fresh,2026-12-25,false,1.6423,1.6423,,4.9269,4.9269,,https://pika.art/model/seedance-2-6,https://take.hk/en/models/seedance-2-6/
 veo-3-1,Veo 3.1 Fast,veo-3-1,3.1 Fast,gemini-api-fast,Google Gemini API (Fast),USD,api,1080p,verified,fresh,2026-12-23,false,0.6,0.6,,1.8,1.8,,https://cloud.google.com/model-garden/pricing,https://take.hk/en/models/veo-3-1/
 veo-3-1,Veo 3.1 Fast,veo-3-1,3.1 Fast,gemini-api-fast,Google Gemini API (Fast),USD,api,4K,verified,fresh,2026-12-23,false,1.5,1.5,,4.5,4.5,,https://cloud.google.com/model-garden/pricing,https://take.hk/en/models/veo-3-1/
 veo-3-1,Veo 3.1 Fast,veo-3-1,3.1 Fast,gemini-api-fast,Google Gemini API (Fast),USD,api,720p,verified,fresh,2026-12-23,false,0.5,0.5,,1.5,1.5,,https://cloud.google.com/model-garden/pricing,https://take.hk/en/models/veo-3-1/
@@ -100,10 +100,10 @@ veo-3-1,Veo 3.1 Lite,veo-3-1,3.1 Lite,gemini-api-lite,Google Gemini API (Lite),U
 veo-3-1,Veo 3.1 Standard,veo-3-1,3.1 Standard,gemini-api-standard,Google Gemini API (Standard),USD,api,1080p,verified,fresh,2026-12-23,false,2,2,,6,6,,https://cloud.google.com/model-garden/pricing,https://take.hk/en/models/veo-3-1/
 veo-3-1,Veo 3.1 Standard,veo-3-1,3.1 Standard,gemini-api-standard,Google Gemini API (Standard),USD,api,4K,verified,fresh,2026-12-23,false,3,3,,9,9,,https://cloud.google.com/model-garden/pricing,https://take.hk/en/models/veo-3-1/
 veo-3-1,Veo 3.1 Standard,veo-3-1,3.1 Standard,gemini-api-standard,Google Gemini API (Standard),USD,api,720p,verified,fresh,2026-12-23,false,2,2,,6,6,,https://cloud.google.com/model-garden/pricing,https://take.hk/en/models/veo-3-1/
-veo-3-1,Veo 3.1,veo-3-1,3.1,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-24,false,2.1,1.575,1.4,6.3,4.725,4.2,https://lumalabs.ai/pricing,https://take.hk/en/models/veo-3-1/
+veo-3-1,Veo 3.1,veo-3-1,3.1,luma,Luma Dream Machine,USD,sub,1080p,verified,fresh,2026-12-25,false,2.1,1.575,1.4,6.3,4.725,4.2,https://lumalabs.ai/pricing,https://take.hk/en/models/veo-3-1/
 wan,Wan 3.0,wan,3.0,higgsfield,Higgsfield (Sub),USD,sub,1080p,verified,fresh,2026-12-23,false,1.9352,1.3521,1.1458,5.8056,4.0563,3.4375,https://higgsfield.ai/pricing.md,https://take.hk/en/models/wan/
 wan,Wan 3.0,wan,3.0,higgsfield,Higgsfield (Sub),USD,sub,720p,verified,fresh,2026-12-23,false,0.8796,0.6146,0.5208,2.6389,1.8438,1.5625,https://higgsfield.ai/pricing.md,https://take.hk/en/models/wan/
-wan,Wan 3.0,wan,3.0,pika,Pika,USD,sub,720p,verified,fresh,2026-12-24,false,0.55,0.4442,,1.65,1.3327,,https://pika.art/pricing,https://take.hk/en/models/wan/
+wan,Wan 3.0,wan,3.0,pika,Pika,USD,sub,720p,verified,fresh,2026-12-25,false,0.55,0.4442,,1.65,1.3327,,https://pika.art/pricing,https://take.hk/en/models/wan/
 wan,Wan,wan,标准版,aliyun-bailian,Aliyun Bailian,CNY,api,1080p,verified,review,2026-12-19,false,6,6,,18,18,,,https://take.hk/en/models/wan/
 wan,Wan,wan,标准版,aliyun-bailian,Aliyun Bailian,CNY,api,720p,verified,review,2026-12-19,false,3,3,,9,9,,,https://take.hk/en/models/wan/
 wan,Wan,wan,标准版,xiaoyunque,Xiaoyunque,CNY,api,720p,verified,expired,2026-12-10,false,,,,,,,https://www.xiaoyunque.com/pricing,https://take.hk/en/models/wan/
@@ -113,8 +113,8 @@ wan,Wan,wan,标准版,higgsfield,Higgsfield (Sub),USD,sub,1080p,verified,fresh,2
 wan,Wan,wan,标准版,higgsfield,Higgsfield (Sub),USD,sub,720p,verified,fresh,2026-12-23,false,1.2315,0.8604,0.7292,3.6944,2.5813,2.1875,https://higgsfield.ai/pricing.md,https://take.hk/en/models/wan/
 wan,Wan,wan,标准版,oiioii,OiiOii,USD,sub,1080p,verified,expired,2026-12-11,false,,,,,,,https://www.oiioii.ai/price,https://take.hk/en/models/wan/
 wan,Wan,wan,标准版,oiioii,OiiOii,USD,sub,720p,verified,expired,2026-12-11,false,,,,,,,https://www.oiioii.ai/price,https://take.hk/en/models/wan/
-wan,Wan,wan,标准版,runway,Runway (Sub),USD,sub,1080p,verified,fresh,2026-12-24,false,2.4,1.5556,1,7.2,4.6667,3,https://runway.com/pricing,https://take.hk/en/models/wan/
-wan,Wan,wan,标准版,topview,Topview,USD,sub,1080p,verified,fresh,2026-12-24,false,,,,,,,https://topview.ai/pricing,https://take.hk/en/models/wan/
-wan,Wan,wan,标准版,topview,Topview,USD,sub,720p,verified,fresh,2026-12-24,false,,,,,,,https://topview.ai/pricing,https://take.hk/en/models/wan/
-wan,Wan,wan,标准版,viggle-ai,Viggle AI,USD,sub,1080p,verified,fresh,2026-12-24,false,,,,,,,,https://take.hk/en/models/wan/
-wan,Wan,wan,标准版,viggle-ai,Viggle AI,USD,sub,720p,verified,fresh,2026-12-24,false,,,,,,,,https://take.hk/en/models/wan/
+wan,Wan,wan,标准版,runway,Runway (Sub),USD,sub,1080p,verified,fresh,2026-12-25,false,2.4,1.5556,1,7.2,4.6667,3,https://runway.com/pricing,https://take.hk/en/models/wan/
+wan,Wan,wan,标准版,topview,Topview,USD,sub,1080p,verified,fresh,2026-12-25,false,,,,,,,https://topview.ai/pricing,https://take.hk/en/models/wan/
+wan,Wan,wan,标准版,topview,Topview,USD,sub,720p,verified,fresh,2026-12-25,false,,,,,,,https://topview.ai/pricing,https://take.hk/en/models/wan/
+wan,Wan,wan,标准版,viggle-ai,Viggle AI,USD,sub,1080p,verified,fresh,2026-12-25,false,,,,,,,,https://take.hk/en/models/wan/
+wan,Wan,wan,标准版,viggle-ai,Viggle AI,USD,sub,720p,verified,fresh,2026-12-25,false,,,,,,,,https://take.hk/en/models/wan/
