@@ -1,6 +1,6 @@
 {
   "schema": "take-api-models/v1",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "count": 10,
   "note": "Verified per-clip ranges at 15s 1080p (status=verified, rechecked within 7 days); verifying = no verified figure at this spec. USD/CNY never converted.",
   "models": [
@@ -15,7 +15,7 @@
       "usd_max": 17.46,
       "cny_min": null,
       "cny_max": null,
-      "plans": 10,
+      "plans": 11,
       "url": "https://take.hk/models/seedance-2-5/",
       "url_en": "https://take.hk/en/models/seedance-2-5/"
     },
@@ -26,11 +26,11 @@
       "version": "2.6",
       "spec": "15s 1080p",
       "status": "verified",
-      "usd_min": 6.85,
+      "usd_min": 6.09,
       "usd_max": 18.66,
       "cny_min": 56.1,
       "cny_max": 56.1,
-      "plans": 8,
+      "plans": 12,
       "url": "https://take.hk/models/seedance-2-6/",
       "url_en": "https://take.hk/en/models/seedance-2-6/"
     },
@@ -41,11 +41,11 @@
       "version": "4.0",
       "spec": "15s 1080p",
       "status": "verified",
-      "usd_min": 2.37,
-      "usd_max": 8.5,
+      "usd_min": 2.04,
+      "usd_max": 3.56,
       "cny_min": null,
       "cny_max": null,
-      "plans": 9,
+      "plans": 4,
       "url": "https://take.hk/models/kling-4-0/",
       "url_en": "https://take.hk/en/models/kling-4-0/"
     },
@@ -117,10 +117,10 @@
       "spec": "15s 1080p",
       "status": "verified",
       "usd_min": 3,
-      "usd_max": 7.2,
+      "usd_max": 7.13,
       "cny_min": null,
       "cny_max": null,
-      "plans": 7,
+      "plans": 4,
       "url": "https://take.hk/models/wan/",
       "url_en": "https://take.hk/en/models/wan/"
     },
