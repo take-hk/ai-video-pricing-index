@@ -1,6 +1,6 @@
 {
   "schema": "take-api-models/v1",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "count": 10,
   "note": "Verified per-clip ranges at 15s 1080p (status=verified, rechecked within 7 days); verifying = no verified figure at this spec. USD/CNY never converted.",
   "models": [
@@ -118,9 +118,9 @@
       "status": "verified",
       "usd_min": 3,
       "usd_max": 7.13,
-      "cny_min": null,
-      "cny_max": null,
-      "plans": 4,
+      "cny_min": 15,
+      "cny_max": 15,
+      "plans": 5,
       "url": "https://take.hk/models/wan/",
       "url_en": "https://take.hk/en/models/wan/"
     },
@@ -133,9 +133,9 @@
       "status": "verified",
       "usd_min": 0.84,
       "usd_max": 1.26,
-      "cny_min": null,
-      "cny_max": null,
-      "plans": 5,
+      "cny_min": 7.5,
+      "cny_max": 7.5,
+      "plans": 7,
       "url": "https://take.hk/models/minimax-h3/",
       "url_en": "https://take.hk/en/models/minimax-h3/"
     },
