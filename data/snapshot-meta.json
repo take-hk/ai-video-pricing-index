@@ -2,27 +2,27 @@
   "schema": "take-pricing-index-meta/v1",
   "source_models_api": "https://take.hk/api/models",
   "source_pricing_api": "https://take.hk/api/pricing",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "calc_version": "pricing-core/v1",
   "pricing_core_sha256_16": "537b0624484b592d",
-  "snapshot_sha256_16": "c639e9d5168f4d4f",
+  "snapshot_sha256_16": "740b331b35a697f1",
   "models_count": 10,
   "rows_total": 204,
-  "rows_verified": 157,
-  "cross_verified_prices": 281,
+  "rows_verified": 153,
+  "cross_verified_prices": 180,
   "counts_by_status": {
-    "verified": 157,
-    "unverified": 26,
+    "verified": 153,
+    "unverified": 32,
     "conflict": 2,
-    "pending": 19
+    "pending": 17
   },
   "counts_by_currency": {
     "USD": 180,
     "CNY": 24
   },
   "counts_by_meter": {
-    "sub": 79,
-    "api": 123,
+    "sub": 80,
+    "api": 122,
     "floor": 2
   }
 }

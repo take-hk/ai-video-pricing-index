@@ -1,6 +1,6 @@
 {
   "schema": "take-api-models/v1",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "count": 10,
   "note": "Verified per-clip ranges at 15s 1080p (status=verified, rechecked within 7 days); verifying = no verified figure at this spec. USD/CNY never converted.",
   "models": [
@@ -12,10 +12,18 @@
       "spec": "15s 1080p",
       "status": "verified",
       "usd_min": 5.73,
-      "usd_max": 17.46,
+      "usd_max": 14.25,
       "cny_min": null,
       "cny_max": null,
-      "plans": 11,
+      "plans": 7,
+      "records_after_filter": 7,
+      "excluded_expired_rows": 3,
+      "verified_dates": [
+        "2026-12-28",
+        "2026-12-31"
+      ],
+      "verified_from": "2026-12-28",
+      "verified_to": "2026-12-31",
       "url": "https://take.hk/models/seedance-2-5/",
       "url_en": "https://take.hk/en/models/seedance-2-5/"
     },
@@ -27,10 +35,18 @@
       "spec": "15s 1080p",
       "status": "verified",
       "usd_min": 6.09,
-      "usd_max": 18.66,
-      "cny_min": 56.1,
-      "cny_max": 56.1,
-      "plans": 12,
+      "usd_max": 15.08,
+      "cny_min": null,
+      "cny_max": null,
+      "plans": 7,
+      "records_after_filter": 7,
+      "excluded_expired_rows": 5,
+      "verified_dates": [
+        "2026-12-28",
+        "2026-12-31"
+      ],
+      "verified_from": "2026-12-28",
+      "verified_to": "2026-12-31",
       "url": "https://take.hk/models/seedance-2-6/",
       "url_en": "https://take.hk/en/models/seedance-2-6/"
     },
@@ -46,6 +62,14 @@
       "cny_min": null,
       "cny_max": null,
       "plans": 4,
+      "records_after_filter": 4,
+      "excluded_expired_rows": 0,
+      "verified_dates": [
+        "2026-12-28",
+        "2026-12-31"
+      ],
+      "verified_from": "2026-12-28",
+      "verified_to": "2026-12-31",
       "url": "https://take.hk/models/kling-4-0/",
       "url_en": "https://take.hk/en/models/kling-4-0/"
     },
@@ -61,6 +85,13 @@
       "cny_min": null,
       "cny_max": null,
       "plans": 3,
+      "records_after_filter": 3,
+      "excluded_expired_rows": 0,
+      "verified_dates": [
+        "2026-12-31"
+      ],
+      "verified_from": "2026-12-31",
+      "verified_to": "2026-12-31",
       "url": "https://take.hk/models/veo-3-1/",
       "url_en": "https://take.hk/en/models/veo-3-1/"
     },
@@ -72,10 +103,17 @@
       "spec": "15s 1080p",
       "status": "verified",
       "usd_min": 0.93,
-      "usd_max": 1.5,
+      "usd_max": 0.93,
       "cny_min": null,
       "cny_max": null,
-      "plans": 3,
+      "plans": 1,
+      "records_after_filter": 1,
+      "excluded_expired_rows": 3,
+      "verified_dates": [
+        "2026-12-28"
+      ],
+      "verified_from": "2026-12-28",
+      "verified_to": "2026-12-28",
       "url": "https://take.hk/models/magi-2/",
       "url_en": "https://take.hk/en/models/magi-2/"
     },
@@ -91,6 +129,13 @@
       "cny_min": null,
       "cny_max": null,
       "plans": 3,
+      "records_after_filter": 3,
+      "excluded_expired_rows": 0,
+      "verified_dates": [
+        "2026-12-31"
+      ],
+      "verified_from": "2026-12-31",
+      "verified_to": "2026-12-31",
       "url": "https://take.hk/models/ray-3-2/",
       "url_en": "https://take.hk/en/models/ray-3-2/"
     },
@@ -106,6 +151,11 @@
       "cny_min": null,
       "cny_max": null,
       "plans": 0,
+      "records_after_filter": 0,
+      "excluded_expired_rows": 0,
+      "verified_dates": [],
+      "verified_from": null,
+      "verified_to": null,
       "url": "https://take.hk/models/gen-4-5/",
       "url_en": "https://take.hk/en/models/gen-4-5/"
     },
@@ -117,10 +167,18 @@
       "spec": "15s 1080p",
       "status": "verified",
       "usd_min": 3,
-      "usd_max": 7.13,
+      "usd_max": 3,
       "cny_min": 15,
       "cny_max": 15,
-      "plans": 5,
+      "plans": 2,
+      "records_after_filter": 2,
+      "excluded_expired_rows": 2,
+      "verified_dates": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "verified_from": "2026-12-29",
+      "verified_to": "2026-12-30",
       "url": "https://take.hk/models/wan/",
       "url_en": "https://take.hk/en/models/wan/"
     },
@@ -135,7 +193,15 @@
       "usd_max": 1.26,
       "cny_min": 7.5,
       "cny_max": 7.5,
-      "plans": 7,
+      "plans": 5,
+      "records_after_filter": 5,
+      "excluded_expired_rows": 3,
+      "verified_dates": [
+        "2026-12-29",
+        "2026-12-31"
+      ],
+      "verified_from": "2026-12-29",
+      "verified_to": "2026-12-31",
       "url": "https://take.hk/models/minimax-h3/",
       "url_en": "https://take.hk/en/models/minimax-h3/"
     },
@@ -151,6 +217,11 @@
       "cny_min": null,
       "cny_max": null,
       "plans": 0,
+      "records_after_filter": 0,
+      "excluded_expired_rows": 0,
+      "verified_dates": [],
+      "verified_from": null,
+      "verified_to": null,
       "url": "https://take.hk/models/flux-3-1-video/",
       "url_en": "https://take.hk/en/models/flux-3-1-video/"
     }
